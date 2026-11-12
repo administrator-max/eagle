@@ -652,7 +652,8 @@
              padding-right:14px;
              background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2210%22 height=%226%22><path d=%22M0 0l5 6 5-6z%22 fill=%22%23ffffff%22/></svg>');
              background-repeat:no-repeat;background-position:right 0 center;">
-      <option value="2026-09" selected>As of Sep 2026</option>
+      <option value="2026-10" selected>As of Oct 2026</option>
+      <option value="2026-09">As of Sep 2026</option>
       <option value="2026-08">As of Aug 2026</option>
       <option value="2026-07">As of Jul 2026</option>
       <option value="2026-06">As of Jun 2026</option>
@@ -1750,6 +1751,171 @@
 // ══════════════════════════════════════════════
 const periodSnapshots = {
 
+  '2026-10': {
+    label:'Oct 2026', caption:'October 2026',
+    nativeBalances:{bos:291049,dbs:301298,bcl:1024963,sgdRaw:6212.47,sgd:4861,ath:686306,lpe:48473,zpp:119352,total:1622171},
+    expenses:{ALL:86449,ALLX:86449,'5E':34243,ATH:11222,LPE:40984,ZPP:0,KIL:0},
+    settlement:0,
+    returnData:[
+      {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:1400000,navDec:1475652,navJan:0,redeemed:true,redeemDate:'12-May-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:3293},
+      {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:1400000,navDec:1480090,navJan:0,redeemed:true,redeemDate:'26-May-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:3293},
+      {name:'KKR Income Trust (5EC)',vintage:2025,ent:'5E',group:'Short Term',strat:'Private – Dir. Lend.',prin:3533721,navDec:3787244,navJan:3805390,redeemed:true,redeemDate:'11-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:108873},
+      {name:'KKR Income Trust (5EC)',vintage:2025,ent:'5E',group:'Short Term',strat:'Private – Dir. Lend.',prin:566279,navDec:614384,navJan:618953,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:24925},
+      {name:'BOS Fixed Deposit (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Deposit',prin:4248776,navDec:4263477,navJan:4277833,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:14701},
+      {name:'BOS Fixed Deposit (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Deposit',prin:895000,navDec:903546,navJan:0,redeemed:true,redeemDate:'26-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'BOS Fixed Deposit (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Deposit',prin:740000,navDec:746816,navJan:747261,redeemed:true,redeemDate:'5-Sep-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'BOS Fixed Deposit (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Deposit',prin:300000,navDec:302104,navJan:302969,redeemed:true,redeemDate:'26-Sep-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'Blackrock ICS USD (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:2660180,navDec:2658000,navJan:2658000,yld:0.0370,mthDiv:8213,ytdDiv:20337,cumDist:20337,janRet:9944},
+      {name:'US T Bills (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:910063,navDec:913002,navJan:916326,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:2939},
+      {name:'US T Bills (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:648945,navDec:654000,navJan:0,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'TIFF Diversifying (DSF)',vintage:2025,ent:'ATH',group:'Short Term',strat:'Alternatives – Hedge',prin:2000000,navDec:2267937,navJan:2267937,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:167246},
+      {name:'QRT Torus (via TIFF)',vintage:2025,ent:'ATH',group:'Short Term',strat:'Alternatives – Hedge',prin:2000000,navDec:2578260,navJan:2578260,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:479648},
+      {name:'PIMCO GIS Income',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:2598436,navDec:2507971,navJan:2409371,redeemed:true,redeemDate:'29-Sep-2026',yld:0.0617,mthDiv:13134,ytdDiv:118206,cumDist:192990,janRet:6472},
+      {name:'JPM Income Fund',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:2591966,navDec:2509518,navJan:2450004,redeemed:true,redeemDate:'29-Sep-2026',yld:0.0626,mthDiv:12233,ytdDiv:115059,cumDist:177226,janRet:40004},
+      {name:'M&G Float Rate HY',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:645785,navDec:619594,navJan:0,redeemed:true,redeemDate:'12-May-2026',yld:0.0000,mthDiv:0,ytdDiv:14956,cumDist:35716,janRet:4696},
+      {name:'M&G Float Rate HY',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:645785,navDec:617879,navJan:0,redeemed:true,redeemDate:'26-May-2026',yld:0.0000,mthDiv:0,ytdDiv:14956,cumDist:35715,janRet:4695},
+      {name:'Invesco Sr Loan (LPE)',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:996871,navDec:947426,navJan:0,redeemed:true,redeemDate:'12-May-2026',yld:0.0000,mthDiv:0,ytdDiv:29112,cumDist:55989,janRet:1913},
+      {name:'Invesco Sr Loan (LPE)',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:996871,navDec:950440,navJan:0,redeemed:true,redeemDate:'26-May-2026',yld:0.0000,mthDiv:0,ytdDiv:29111,cumDist:55988,janRet:1913},
+      {name:'KKR Income Trust (LPE)',vintage:2025,ent:'LPE',group:'Short Term',strat:'Private – Dir. Lend.',prin:3000000,navDec:2910810,navJan:2914363,yld:0.0780,mthDiv:18948,ytdDiv:198953,cumDist:246321,janRet:121977},
+      {name:'Blackstone BCRED-iCap',vintage:2025,ent:'LPE',group:'Short Term',strat:'Private – Dir. Lend.',prin:2000000,navDec:1860630,navJan:1856417,yld:0.0784,mthDiv:12133,ytdDiv:133653,cumDist:162512,janRet:15557},
+      {name:'OTIC iCap',vintage:2025,ent:'LPE',group:'Short Term',strat:'Private – Dir. Lend.',prin:262792,navDec:246787,navJan:243293,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:11169,cumDist:14498,janRet:-2751},
+      {name:'OTIC iCap',vintage:2025,ent:'LPE',group:'Short Term',strat:'Private – Dir. Lend.',prin:1737208,navDec:1603352,navJan:1616563,yld:0.0792,mthDiv:10669,ytdDiv:106459,cumDist:128458,janRet:-24278},
+      {name:'BOS Fixed Deposit (LPE)',vintage:2026,ent:'LPE',group:'Short Term',strat:'Deposit',prin:640000,navDec:642565,navJan:644715,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:2565},
+      {name:'BOS Fixed Deposit (LPE)',vintage:2026,ent:'LPE',group:'Short Term',strat:'Deposit',prin:600000,navDec:604288,navJan:605937,redeemed:true,redeemDate:'26-Sep-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'Blackrock ICS USD (LPE)',vintage:2026,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:2203524,navDec:2201500,navJan:2201500,yld:0.0369,mthDiv:6802,ytdDiv:24070,cumDist:24070,janRet:15244},
+      {name:'Blackrock ICS USD (LPE)',vintage:2026,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:170156,navDec:170000,navJan:0,redeemed:true,redeemDate:'31-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'US T Bills (LPE)',vintage:2026,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:5067519,navDec:254606,navJan:5083097,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:819,capitalCall:4813732},
+      {name:'US T Bills (LPE)',vintage:2026,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:1376650,navDec:1387500,navJan:0,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'MSA Venture III',vintage:2021,ent:'5E',group:'Long Term',strat:'Private – VC',prin:914648,navDec:977409,navJan:977409,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:78634},
+      {name:'NB Credit Opp. II',vintage:2021,ent:'5E',group:'Long Term',strat:'Private – Credit',prin:455420,navDec:806482,navJan:806482,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:36543},
+      {name:'Lexington Cap. X',vintage:2022,ent:'5E',group:'Long Term',strat:'Private – Secondary',prin:2203221,navDec:3361429,navJan:3361429,yld:0.0000,mthDiv:0,ytdDiv:8820,cumDist:8820,janRet:1420},
+      {name:'Colbeck Strat. III',vintage:2023,ent:'5E',group:'Long Term',strat:'Private – Credit',prin:2481357,navDec:2678381,navJan:2678381,yld:0.1020,mthDiv:0,ytdDiv:112070,cumDist:228225,janRet:177917},
+      {name:'PSG Equity VI',vintage:2024,ent:'5E',group:'Long Term',strat:'Private – Buyout',prin:1834346,navDec:1908539,navJan:1908539,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:37910},
+      {name:'Gunung Raja (GGRP)',vintage:2023,ent:'5E',group:'Long Term - GGRP',strat:'Public – Equity',prin:2447232,navDec:7527038,navJan:7020746,yld:0.0000,mthDiv:0,ytdDiv:456721,cumDist:456721,janRet:1625297},
+      {name:'BlueMark (ATH)',vintage:2023,ent:'ATH',group:'Long Term',strat:'Direct Co-Investment',prin:500000,navDec:500000,navJan:500000,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'Thrive (ATH)',vintage:2024,ent:'ATH',group:'Long Term',strat:'Direct Co-Investment',prin:250000,navDec:250000,navJan:250000,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'Asia Heritage (ATH)',vintage:2024,ent:'ATH',group:'Long Term',strat:'Direct Co-Investment',prin:250000,navDec:250000,navJan:250000,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'Bonaccord Cap. II',vintage:2024,ent:'ATH',group:'Long Term',strat:'Private – GP Stakes',prin:1571571,navDec:3563801,navJan:3240989,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:34720,janRet:262376,recallableDist:322812},
+      {name:'CF PE Co-Inv. V',vintage:2025,ent:'ATH',group:'Long Term',strat:'Private – Buyout',prin:630000,navDec:696592,navJan:696592,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:66592},
+      {name:'Clearlake Cap. VIII',vintage:2024,ent:'LPE',group:'Long Term',strat:'Private – Buyout',prin:1345031,navDec:1397137,navJan:1397137,yld:0.0000,mthDiv:0,ytdDiv:2563,cumDist:2563,janRet:183069},
+      {name:'Galvanize Innov. I',vintage:2022,ent:'LPE',group:'Long Term',strat:'Private – Climate VC',prin:604193,navDec:700181,navJan:700181,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:122959},
+      {name:'Thoma Bravo XVI-A',vintage:2025,ent:'LPE',group:'Long Term',strat:'Private – Buyout',prin:1008149,navDec:983211,navJan:983211,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:-13346},
+      {name:'CA Select Co-Inv. (LPE)',vintage:2024,ent:'LPE',group:'Long Term',strat:'Private – Buyout',prin:425756,navDec:353319,navJan:455819,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:30471,capitalCall:102500},
+      {name:'Odin Hills J8',vintage:2025,ent:'KIL',group:'Real Estate',strat:'Real Asset – Property',prin:4468769,navDec:4462563,navJan:4468769,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0,capitalCall:6205},
+      {name:'PIMCO GIS Income (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:2650000,navDec:2843384,navJan:2747472,redeemed:true,redeemDate:'29-Sep-2026',yld:0.0775,mthDiv:0,ytdDiv:0,cumDist:0,janRet:7993},
+      {name:'Invesco Sr Loan (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:2750000,navDec:2831753,navJan:0,redeemed:true,redeemDate:'12-May-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:2066},
+      {name:'JPM Income Fund (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:2750000,navDec:2924556,navJan:2868342,redeemed:true,redeemDate:'29-Sep-2026',yld:0.0576,mthDiv:0,ytdDiv:0,cumDist:0,janRet:46282},
+      {name:'FTIF Franklin HY',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:2750000,navDec:2932446,navJan:0,redeemed:true,redeemDate:'12-May-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:26491},
+      {name:'KKR Income Trust (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Private – Dir. Lend.',prin:5343675,navDec:5825027,navJan:5852937,redeemed:true,redeemDate:'11-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:167454},
+      {name:'KKR Income Trust (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Private – Dir. Lend.',prin:856325,navDec:944962,navJan:951990,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:38335},
+      {name:'Blackstone BCRED (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Private – Dir. Lend.',prin:2905206,navDec:3028254,navJan:3012349,redeemed:true,redeemDate:'7-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:23119},
+      {name:'Blackstone BCRED (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Private – Dir. Lend.',prin:3094794,navDec:3226947,navJan:3240683,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:25703},
+      {name:'OTIC iCap (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Private – Dir. Lend.',prin:788376,navDec:814380,navJan:807804,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:-8822},
+      {name:'OTIC iCap (ZPP)',vintage:2025,ent:'ZPP',group:'Short Term',strat:'Private – Dir. Lend.',prin:5211624,navDec:5358555,navJan:5438365,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:-83283},
+      {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Deposit',prin:9869520,navDec:9912271,navJan:9945293,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:42751},
+      {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Deposit',prin:2882000,navDec:2909520,navJan:0,redeemed:true,redeemDate:'26-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:4076700,navDec:4075200,navJan:4075200,yld:0.0370,mthDiv:12591,ytdDiv:31133,cumDist:31133,janRet:17042},
+      {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:7113613,navDec:1555485,navJan:7140156,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:4896,capitalCall:5563024},
+      {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1143313,navDec:1152800,navJan:0,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:513040,navDec:550967,navJan:550967,yld:0.0167,mthDiv:0,ytdDiv:29148,cumDist:29148,janRet:67075},    ],
+    investments:[
+      {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:0,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0525,dpi:0.0000,months:18},
+      {name:'KKR Income Trust (5EC)',vintage:2025,ent:'5E',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:566279,nav:618953,unf:0,dist:3805390,yield:0.0000,irr:0.0528,dpi:6.7189,months:19},
+      {name:'BOS Fixed Deposit (5EC)',vintage:2026,ent:'5E',cls:'dep',strat:'Deposit',group:'Short Term',prin:4248776,nav:4277833,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:6},
+      {name:'Blackrock ICS USD (5EC)',vintage:2026,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:2660180,nav:2658000,unf:0,dist:20337,yield:0.0030,irr:-0.0133,dpi:0.0027,months:6},
+      {name:'US T Bills (5EC)',vintage:2026,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:910063,nav:916326,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.0000,months:6},
+      {name:'MSA Venture III',vintage:2021,ent:'5E',cls:'priv',strat:'Private – VC',group:'Long Term',prin:914648,nav:977409,unf:85352,dist:0,yield:0.0000,irr:-0.0054,dpi:0.0000,months:49},
+      {name:'NB Credit Opp. II',vintage:2021,ent:'5E',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:455420,nav:806482,unf:544580,dist:420661,yield:0.0000,irr:0.1170,dpi:0.5476,months:40},
+      {name:'Lexington Cap. X',vintage:2022,ent:'5E',cls:'priv',strat:'Private – Secondary',group:'Long Term',prin:2203221,nav:3361429,unf:2796779,dist:478679,yield:0.0000,irr:0.1750,dpi:0.2116,months:32},
+      {name:'Colbeck Strat. III',vintage:2023,ent:'5E',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:2481357,nav:2678381,unf:2518643,dist:581952,yield:0.1020,irr:0.1010,dpi:0.2118,months:24},
+      {name:'PSG Equity VI',vintage:2024,ent:'5E',cls:'priv',strat:'Private – Buyout',group:'Long Term',prin:1834346,nav:1908539,unf:3165654,dist:123916,yield:0.0000,irr:0.0450,dpi:0.0675,months:16},
+      {name:'BlueMark (ATH)',vintage:2023,ent:'ATH',cls:'co',strat:'Direct Co-Investment',group:'Long Term',prin:500000,nav:500000,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:34},
+      {name:'Thrive (ATH)',vintage:2024,ent:'ATH',cls:'co',strat:'Direct Co-Investment',group:'Long Term',prin:250000,nav:250000,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:33},
+      {name:'Asia Heritage (ATH)',vintage:2024,ent:'ATH',cls:'co',strat:'Direct Co-Investment',group:'Long Term',prin:250000,nav:250000,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:30},
+      {name:'Bonaccord Cap. II',vintage:2024,ent:'ATH',cls:'priv',strat:'Private – GP Stakes',group:'Long Term',prin:1571571,nav:3240989,unf:3428429,dist:849290,yield:0.0000,irr:0.8910,dpi:0.4482,months:30},
+      {name:'CF PE Co-Inv. V',vintage:2025,ent:'ATH',cls:'priv',strat:'Private – Buyout',group:'Long Term',prin:630000,nav:696592,unf:370000,dist:0,yield:0.0000,irr:-0.0900,dpi:0.0000,months:9},
+      {name:'TIFF Diversifying (DSF)',vintage:2025,ent:'ATH',cls:'alt',strat:'Alternatives – Hedge',group:'Short Term',prin:2000000,nav:2267937,unf:0,dist:0,yield:0.0750,irr:0.1291,dpi:0.0000,months:13},
+      {name:'QRT Torus (via TIFF)',vintage:2025,ent:'ATH',cls:'alt',strat:'Alternatives – Hedge',group:'Short Term',prin:2000000,nav:2578260,unf:0,dist:0,yield:0.0000,irr:0.2205,dpi:0.0000,months:13},
+      {name:'KKR Income Trust (LPE)',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:3000000,nav:2914363,unf:0,dist:227373,yield:0.0287,irr:0.0287,dpi:0.0632,months:13},
+      {name:'Blackstone BCRED-iCap',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:2000000,nav:1856417,unf:0,dist:148624,yield:0.0027,irr:0.0027,dpi:0.0622,months:13},
+      {name:'OTIC iCap',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:1737208,nav:1616563,unf:0,dist:374128,yield:-0.0256,irr:-0.0256,dpi:0.2032,months:13},
+      {name:'BOS Fixed Deposit (LPE)',vintage:2026,ent:'LPE',cls:'dep',strat:'Deposit',group:'Short Term',prin:640000,nav:644715,unf:0,dist:5937,yield:0.0000,irr:0.0000,dpi:0.0000,months:5},
+      {name:'Blackrock ICS USD (LPE)',vintage:2026,ent:'LPE',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:2203524,nav:2201500,unf:0,dist:19983,yield:0.0000,irr:0.0000,dpi:0.0030,months:6},
+      {name:'US T Bills (LPE)',vintage:2026,ent:'LPE',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:5067519,nav:5083097,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.0000,months:6},
+      {name:'Clearlake Cap. VIII',vintage:2024,ent:'LPE',cls:'priv',strat:'Private – Buyout',group:'Long Term',prin:1345031,nav:1397137,unf:3654969,dist:2193,yield:0.0000,irr:-0.3430,dpi:0.0007,months:12},
+      {name:'Galvanize Innov. I',vintage:2022,ent:'LPE',cls:'priv',strat:'Private – Climate VC',group:'Long Term',prin:604193,nav:700181,unf:395807,dist:29197,yield:0.0000,irr:-0.1100,dpi:0.0523,months:11},
+      {name:'Thoma Bravo XVI-A',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Buyout',group:'Long Term',prin:1008149,nav:983211,unf:3991851,dist:0,yield:0.0000,irr:-0.0660,dpi:0.0000,months:9},
+      {name:'CA Select Co-Inv. (LPE)',vintage:2024,ent:'LPE',cls:'priv',strat:'Private – Buyout',group:'Long Term',prin:425756,nav:455819,unf:574244,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:7},
+      {name:'Gunung Raja (GGRP)',vintage:2023,ent:'5E',cls:'pub',strat:'Public – Equity',group:'Long Term - GGRP',prin:2447232,nav:7020746,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:43},
+      {name:'Odin Hills J8',vintage:2025,ent:'KIL',cls:'re',strat:'Real Asset – Property',group:'Real Estate',prin:4468769,nav:4468769,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:18},
+      {name:'PIMCO GIS Income (ZPP)',vintage:2025,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:2650000,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0601,dpi:0.0000,months:18},
+      {name:'JPM Income Fund (ZPP)',vintage:2025,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:2750000,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0446,dpi:0.0000,months:18},
+      {name:'KKR Income Trust (ZPP)',vintage:2025,ent:'ZPP',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:856325,nav:951990,unf:0,dist:5852937,yield:0.0000,irr:0.0600,dpi:6.8341,months:19},
+      {name:'Blackstone BCRED (ZPP)',vintage:2025,ent:'ZPP',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:3094794,nav:3240683,unf:0,dist:3012349,yield:0.0000,irr:0.0306,dpi:0.9733,months:19},
+      {name:'OTIC iCap (ZPP)',vintage:2025,ent:'ZPP',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:5211624,nav:5438365,unf:0,dist:807804,yield:0.0000,irr:0.0139,dpi:0.1550,months:19},
+      {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',cls:'dep',strat:'Deposit',group:'Short Term',prin:9869520,nav:9945293,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.0000,months:6},
+      {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:4076700,nav:4075200,unf:0,dist:25933,yield:0.0000,irr:0.0000,dpi:0.0016,months:6},
+      {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:7113613,nav:7140156,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.0000,months:6},
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:513040,nav:550967,unf:1586960,dist:25969,yield:0.0167,irr:0.3187,dpi:0.0350,months:9},    ],
+    cashMap:{ALL:2476302,'5E':1622171,ATH:686306,LPE:48473,ZPP:119352,KIL:0},
+    sbMap:{ALL:60296157,'5E':8471112,ATH:3218878,LPE:14316655,ZPP:34289512,KIL:0},
+    fcMap:{ALL:39709878,'5E':948033,ATH:232670,LPE:5707271,ZPP:32821904,KIL:0},
+    totalAUM: 91148604,
+    cashVals:[3238552,4086017,3888071,3884653,3883022,3338239,3329930,3329634,2825972,2874775,2317655,3406838,1930962,2008013,1419695,1654330,1622171],
+    standbyFunds:[
+      {name:'LL Fixed Deposit',  ent:'ZPP', strat:'Deposit',              group:'Short Term', val:3497825},
+      {name:'KKR Income Trust',  ent:'ZPP', strat:'Private – Dir. Lend.', group:'Short Term', val:951990},
+      {name:'Blackstone BCRED',  ent:'ZPP', strat:'Private – Dir. Lend.', group:'Short Term', val:3240683},
+      {name:'OTIC iCap',         ent:'ZPP', strat:'Private – Dir. Lend.', group:'Short Term', val:5438365},
+      {name:'BOS Fixed Deposit', ent:'ZPP', strat:'Deposit',              group:'Short Term', val:9945293},
+      {name:'Blackrock ICS USD', ent:'ZPP', strat:'Public – Fixed Inc.',  group:'Short Term', val:4075200},
+      {name:'US T Bills',        ent:'ZPP', strat:'Public – Fixed Inc.',  group:'Short Term', val:7140156},
+      {name:'KKR Income Trust',  ent:'5E',  strat:'Private – Dir. Lend.', group:'Short Term', val:618953},
+      {name:'BOS Fixed Deposit', ent:'5E',  strat:'Deposit',              group:'Short Term', val:4277833},
+      {name:'Blackrock ICS USD', ent:'5E',  strat:'Public – Fixed Inc.',  group:'Short Term', val:2658000},
+      {name:'US T Bills',        ent:'5E',  strat:'Public – Fixed Inc.',  group:'Short Term', val:916326},
+      {name:'AMH_FD',            ent:'ATH', strat:'Liquid Fund',          group:'Short Term', val:3218878},
+      {name:'BOS Fixed Deposit', ent:'LPE', strat:'Deposit',              group:'Short Term', val:644715},
+      {name:'Blackrock ICS USD', ent:'LPE', strat:'Public – Fixed Inc.',  group:'Short Term', val:2201500},
+      {name:'US T Bills',        ent:'LPE', strat:'Public – Fixed Inc.',  group:'Short Term', val:5083097},
+      {name:'KKR Income Trust',  ent:'LPE', strat:'Private – Dir. Lend.', group:'Short Term', val:2914363},
+      {name:'Blackstone BCRED',  ent:'LPE', strat:'Private – Dir. Lend.', group:'Short Term', val:1856417},
+      {name:'OTIC iCap',         ent:'LPE', strat:'Private – Dir. Lend.', group:'Short Term', val:1616563}
+    ],
+    fcCards:{
+      fc5e:[
+        {label:'Cash/FD',sign:'+',val:1622171},
+        {label:'Standby Funds',sign:'+',val:8471112},
+        {label:'Unfunded Commitments',sign:'−',val:9111008},
+        {label:'Expenses Forecast',sign:'−',val:34243},
+        {label:'Free Cash',sign:'=',val:948033}
+      ],
+      fcAth:[
+        {label:'Cash/FD',sign:'+',val:686306},
+        {label:'Standby Funds',sign:'+',val:3218878},
+        {label:'Unfunded (KT portion)',sign:'−',val:3661292},
+        {label:'Expenses Forecast',sign:'−',val:11222},
+        {label:'Settlement to 5E',sign:'−',val:0},
+        {label:'Free Cash',sign:'=',val:232670}
+      ],
+      fcLpe:[
+        {label:'Cash/FD',sign:'+',val:48473},
+        {label:'Standby Funds',sign:'+',val:14316655},
+        {label:'Unfunded Commitments',sign:'−',val:8616872},
+        {label:'Expenses Forecast',sign:'−',val:40984},
+        {label:'Free Cash',sign:'=',val:5707271}
+      ],
+      fcZpp:[
+        {label:'Cash/FD',sign:'+',val:119352},
+        {label:'LL Fixed Deposit',sign:'+',val:3497825},
+        {label:'BOS Portfolios',sign:'+',val:30791688},
+        {label:'Unfunded Commitments',sign:'−',val:1586960},
+        {label:'Free Cash',sign:'=',val:32821904}
+      ]
+    },
+    entityMeta: null,
+  },
+
   '2026-05': {
     label:'May 2026', caption:'May 2026',
     nativeBalances:{bos:1564209,dbs:494338,bcl:1347947,sgdRaw:440.9,sgd:345,ath:1165613,lpe:1599619,zpp:22355,total:3406838},
@@ -1963,7 +2129,7 @@ const periodSnapshots = {
       {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Deposit',prin:2882000,navDec:2882000,navJan:2902042,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1729700,navDec:1729200,navJan:1729200,yld:0.0000,mthDiv:5200,ytdDiv:6239,cumDist:6239,janRet:539},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1143313,navDec:1146879,navJan:1150821,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:3566},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:530839,navDec:578738,navJan:578738,yld:0.0167,mthDiv:0,ytdDiv:18580,cumDist:18580,janRet:66479}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:530839,navDec:568766,navJan:568766,yld:0.0167,mthDiv:0,ytdDiv:18580,cumDist:18580,janRet:56507}
     ],
     investments:[
       {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:2800000,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0525,dpi:0.00,months:16},
@@ -2009,7 +2175,7 @@ const periodSnapshots = {
       {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',cls:'dep',strat:'Deposit',group:'Short Term',prin:2882000,nav:2902042,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.00,months:3},
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:1729700,nav:1729200,unf:0,dist:1039,yield:0.0000,irr:0.0000,dpi:0.0006,months:3},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:1143313,nav:1150821,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.00,months:3},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:530839,nav:578738,unf:1569161,dist:18580,yield:0.0167,irr:0.3187,dpi:0.0350,months:6}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:530839,nav:568766,unf:1569161,dist:18580,yield:0.0167,irr:0.3187,dpi:0.0350,months:6}
     ],
     cashMap:{ALL:3200338,'5E':2008013,ATH:1078544,LPE:75898,ZPP:37883,KIL:0},
     sbMap:{ALL:61589554,'5E':8274745,ATH:3439561,LPE:15675659,ZPP:34199589,KIL:0},
@@ -2091,8 +2257,8 @@ const periodSnapshots = {
       {name:'Blackrock ICS USD (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:2660180,navDec:2658000,navJan:2658000,yld:0.0030,mthDiv:4979,ytdDiv:12124,cumDist:12124,janRet:4965},
       {name:'US T Bills (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:910063,navDec:910502,navJan:913002,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:439},
       {name:'US T Bills (5EC)',vintage:2026,ent:'5E',group:'Short Term',strat:'Public – Fixed Inc.',prin:648945,navDec:654000,navJan:0,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
-      {name:'TIFF Diversifying (DSF)',vintage:2025,ent:'ATH',group:'Short Term',strat:'Alternatives – Hedge',prin:2000000,navDec:2258433,navJan:2258433,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:157742},
-      {name:'QRT Torus (via TIFF)',vintage:2025,ent:'ATH',group:'Short Term',strat:'Alternatives – Hedge',prin:2000000,navDec:2455341,navJan:2455341,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:356729},
+      {name:'TIFF Diversifying (DSF)',vintage:2025,ent:'ATH',group:'Short Term',strat:'Alternatives – Hedge',prin:2000000,navDec:2258433,navJan:2267937,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:157742},
+      {name:'QRT Torus (via TIFF)',vintage:2025,ent:'ATH',group:'Short Term',strat:'Alternatives – Hedge',prin:2000000,navDec:2455341,navJan:2578260,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:356729},
       {name:'PIMCO GIS Income',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:2598436,navDec:2507971,navJan:2409371,redeemed:true,redeemDate:'29-Sep-2026',yld:0.0617,mthDiv:13134,ytdDiv:118206,cumDist:192990,janRet:6472},
       {name:'JPM Income Fund',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:2591966,navDec:2509518,navJan:2450004,redeemed:true,redeemDate:'29-Sep-2026',yld:0.0626,mthDiv:12233,ytdDiv:115059,cumDist:177226,janRet:40004},
       {name:'M&G Float Rate HY',vintage:2025,ent:'LPE',group:'Short Term',strat:'Public – Fixed Inc.',prin:645785,navDec:619594,navJan:0,redeemed:true,redeemDate:'12-May-2026',yld:0.0000,mthDiv:0,ytdDiv:14956,cumDist:35716,janRet:4696},
@@ -2140,7 +2306,7 @@ const periodSnapshots = {
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:4076700,navDec:4075200,navJan:4075200,yld:0.0000,mthDiv:6917,ytdDiv:18542,cumDist:18542,janRet:10125},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1550589,navDec:1551225,navJan:1555485,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:636},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1143313,navDec:1152800,navJan:0,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:513040,navDec:578738,navJan:560939,yld:0.0167,mthDiv:10568,ytdDiv:29148,cumDist:29148,janRet:66479,recallableDist:17799}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:513040,navDec:568766,navJan:550967,yld:0.0167,mthDiv:10568,ytdDiv:29148,cumDist:29148,janRet:56507,recallableDist:17799}
     ],
     investments:[
       {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:0,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0525,dpi:0.00,months:18},
@@ -2158,8 +2324,8 @@ const periodSnapshots = {
       {name:'Asia Heritage (ATH)',vintage:2024,ent:'ATH',cls:'co',strat:'Direct Co-Investment',group:'Long Term',prin:250000,nav:250000,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.00,months:29},
       {name:'Bonaccord Cap. II',vintage:2024,ent:'ATH',cls:'priv',strat:'Private – GP Stakes',group:'Long Term',prin:1894382,nav:3563801,unf:3105618,dist:849290,yield:0.0000,irr:0.891,dpi:0.4482,months:29},
       {name:'CF PE Co-Inv. V',vintage:2025,ent:'ATH',cls:'priv',strat:'Private – Buyout',group:'Long Term',prin:630000,nav:696592,unf:370000,dist:0,yield:0.0000,irr:-0.090,dpi:0.0,months:8},
-      {name:'TIFF Diversifying (DSF)',vintage:2025,ent:'ATH',cls:'alt',strat:'Alternatives – Hedge',group:'Short Term',prin:2000000,nav:2258433,unf:0,dist:0,yield:0.0750,irr:0.12907,dpi:0.00,months:12},
-      {name:'QRT Torus (via TIFF)',vintage:2025,ent:'ATH',cls:'alt',strat:'Alternatives – Hedge',group:'Short Term',prin:2000000,nav:2455341,unf:0,dist:0,yield:0.0000,irr:0.22050,dpi:0.00,months:12},
+      {name:'TIFF Diversifying (DSF)',vintage:2025,ent:'ATH',cls:'alt',strat:'Alternatives – Hedge',group:'Short Term',prin:2000000,nav:2267937,unf:0,dist:0,yield:0.0750,irr:0.12907,dpi:0.00,months:12},
+      {name:'QRT Torus (via TIFF)',vintage:2025,ent:'ATH',cls:'alt',strat:'Alternatives – Hedge',group:'Short Term',prin:2000000,nav:2578260,unf:0,dist:0,yield:0.0000,irr:0.22050,dpi:0.00,months:12},
       {name:'KKR Income Trust (LPE)',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:3000000,nav:2910810,unf:0,dist:208425,yield:0.02866,irr:0.02866,dpi:0.06316,months:12},
       {name:'Blackstone BCRED-iCap',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:2000000,nav:1860630,unf:0,dist:136491,yield:0.00268,irr:0.00268,dpi:0.06219,months:12},
       {name:'OTIC iCap',vintage:2025,ent:'LPE',cls:'priv',strat:'Private – Dir. Lend.',group:'Short Term',prin:1737208,nav:1603352,unf:0,dist:363459,yield:-0.02563,irr:-0.02563,dpi:0.20321,months:12},
@@ -2180,7 +2346,7 @@ const periodSnapshots = {
       {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',cls:'dep',strat:'Deposit',group:'Short Term',prin:9869520,nav:9912271,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.00,months:5},
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:4076700,nav:4075200,unf:0,dist:13342,yield:0.0000,irr:0.0000,dpi:0.0016,months:5},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:1550589,nav:1555485,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.00,months:5},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:513040,nav:560939,unf:1586960,dist:25969,yield:0.0167,irr:0.3187,dpi:0.0350,months:8}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:513040,nav:550967,unf:1586960,dist:25969,yield:0.0167,irr:0.3187,dpi:0.0350,months:8}
     ],
     cashMap:{ALL:12668196,'5E':1654330,ATH:376407,LPE:4968845,ZPP:5668614,KIL:0},
     sbMap:{ALL:49709564,'5E':8448863,ATH:3227563,LPE:9473463,ZPP:28559675,KIL:0},
@@ -2303,7 +2469,7 @@ const periodSnapshots = {
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:4076700,navDec:1729200,navJan:4075200,yld:0.0000,mthDiv:5386,ytdDiv:11625,cumDist:11625,janRet:5739,capitalCall:2347000},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1550589,navDec:1150821,navJan:1551225,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0,capitalCall:399768},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1143313,navDec:1152800,navJan:0,redeemed:true,redeemDate:'20-Aug-2026',yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:530839,navDec:578738,navJan:578738,yld:0.0167,mthDiv:0,ytdDiv:18580,cumDist:18580,janRet:66479}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:530839,navDec:568766,navJan:568766,yld:0.0167,mthDiv:0,ytdDiv:18580,cumDist:18580,janRet:56507}
     ],
     investments:[
       {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:0,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0525,dpi:0.00,months:17},
@@ -2349,7 +2515,7 @@ const periodSnapshots = {
       {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',cls:'dep',strat:'Deposit',group:'Short Term',prin:9869520,nav:9880269,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.00,months:4},
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:4076700,nav:4075200,unf:0,dist:6425,yield:0.0000,irr:0.0000,dpi:0.0016,months:4},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:1550589,nav:1551225,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.00,months:4},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:530839,nav:578738,unf:1569161,dist:18580,yield:0.0167,irr:0.3187,dpi:0.0350,months:7}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:530839,nav:568766,unf:1569161,dist:18580,yield:0.0167,irr:0.3187,dpi:0.0350,months:7}
     ],
     cashMap:{ALL:2441946,'5E':1419695,ATH:538785,LPE:465950,ZPP:17516,KIL:0},
     sbMap:{ALL:60979331,'5E':8428032,ATH:3217973,LPE:15096658,ZPP:34236668,KIL:0},
@@ -2467,7 +2633,7 @@ const periodSnapshots = {
       {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Deposit',prin:2882000,navDec:2882000,navJan:2882000,yld:0.0000,mthDiv:0,ytdDiv:0,cumDist:0,janRet:0},
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1729700,navDec:1729200,navJan:1729200,yld:0.0000,mthDiv:1039,ytdDiv:1039,cumDist:1039,janRet:-500},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',group:'Short Term',strat:'Public – Fixed Inc.',prin:1143313,navDec:1143597,navJan:1146879,yld:0.0181,mthDiv:0,ytdDiv:0,cumDist:0,janRet:284},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:530839,navDec:577701,navJan:578738,yld:0.0167,mthDiv:9290,ytdDiv:18580,cumDist:18580,janRet:56152,capitalCall:0}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',group:'Long Term',strat:'Private – Credit',prin:530839,navDec:577701,navJan:568766,yld:0.0167,mthDiv:9290,ytdDiv:18580,cumDist:18580,janRet:56152,capitalCall:0}
     ],
     investments:[
       {name:'INVESCO Sr Loan (5EC)',vintage:2025,ent:'5E',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:2800000,nav:0,unf:0,dist:0,yield:0.0000,irr:0.0525,dpi:0.00,months:15},
@@ -2513,7 +2679,7 @@ const periodSnapshots = {
       {name:'BOS Fixed Deposit (ZPP)',vintage:2026,ent:'ZPP',cls:'dep',strat:'Deposit',group:'Short Term',prin:2882000,nav:2882000,unf:0,dist:0,yield:0.0000,irr:0.0000,dpi:0.00,months:2},
       {name:'Blackrock ICS USD (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:1729700,nav:1729200,unf:0,dist:1039,yield:0.0000,irr:0.0000,dpi:0.00,months:2},
       {name:'US T Bills (ZPP)',vintage:2026,ent:'ZPP',cls:'pub',strat:'Public – Fixed Inc.',group:'Short Term',prin:1143313,nav:1146879,unf:0,dist:0,yield:0.0181,irr:0.0181,dpi:0.00,months:2},
-      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:530839,nav:578738,unf:1569161,dist:9290,yield:0.0167,irr:0.3187,dpi:0.0175,months:5}
+      {name:'BSP Structured Cr. V',vintage:2026,ent:'ZPP',cls:'priv',strat:'Private – Credit',group:'Long Term',prin:530839,nav:568766,unf:1569161,dist:9290,yield:0.0167,irr:0.3187,dpi:0.0175,months:5}
     ],
     cashMap:{ALL:3071913,'5E':1930962,ATH:1065399,LPE:42869,ZPP:32683,KIL:0},
     sbMap:{ALL:62050114,'5E':8242746,ATH:3429299,LPE:15748076,ZPP:34629993,KIL:0},
@@ -3051,7 +3217,7 @@ const periodSnapshots = {
 
 };
 
-let activePeriod = '2026-09';
+let activePeriod = '2026-10';
 let activeCashMap, activeFcMap, activeSbMap, activeTotalAUM, activeFcCards, activeStandbyFunds;
 
 function setPeriod(key) {
@@ -3507,6 +3673,7 @@ function renderExpenses() {
 
 function updateKILSummaryKPI() {
   const isJan = activePeriod === '2026-01';
+  const isOct26   = activePeriod === '2026-10';
   const isSep26   = activePeriod === '2026-09';
   const isJul26   = activePeriod === '2026-07';
   const isAug26   = activePeriod === '2026-08';
@@ -3514,8 +3681,8 @@ function updateKILSummaryKPI() {
   const isMay26   = activePeriod === '2026-05';
   const isApr26   = activePeriod === '2026-04';
   const isMar26   = activePeriod === '2026-03';
-  const spent     = isSep26 ? 4462563 : (isAug26||isJul26||isJun26||isMay26) ? 4046782 : isApr26 ? 3537505 : isMar26 ? 3097199 : 3093622;
-  const remaining = isSep26 ? 703089 : (isAug26||isJul26||isJun26||isMay26) ? 1118870 : isApr26 ? 1628146 : isMar26 ? 2068453 : 2072030;
+  const spent     = isOct26 ? 4468769 : isSep26 ? 4462563 : (isAug26||isJul26||isJun26||isMay26) ? 4046782 : isApr26 ? 3537505 : isMar26 ? 3097199 : 3093622;
+  const remaining = isOct26 ? 696883 : isSep26 ? 703089 : (isAug26||isJul26||isJun26||isMay26) ? 1118870 : isApr26 ? 1628146 : isMar26 ? 2068453 : 2072030;
   const budget    = 5165652;
   const util      = (spent / budget * 100).toFixed(1);
   const spentM    = (spent / 1e6).toFixed(3) + 'M';
@@ -3543,6 +3710,7 @@ function updateKILSummaryKPI() {
   }
 }
 function renderKILGauges() {
+  const isOct = activePeriod === '2026-10';
   const isSep = activePeriod === '2026-09';
   const isJul = activePeriod === '2026-07';
   const isAug = activePeriod === '2026-08';
@@ -3550,15 +3718,16 @@ function renderKILGauges() {
   const isMay = activePeriod === '2026-05';
   const isApr = activePeriod === '2026-04';
   const isMar = activePeriod === '2026-03';
+  const isJan = activePeriod === '2026-01';
   const data = [
     {name:'Land Purchase',  bud:1737968, act:1806005},
-    {name:'PM Fees',        bud:929144,  act:isSep ? 828862 : (isAug||isJul||isJun||isMay) ? 741758  : 565627},
-    {name:'Construction',   bud:2339572, act:isSep ? 1778127 : (isAug||isJul||isJun||isMay) ? 1449450 : isApr ? 1117143 : 676837},
+    {name:'PM Fees',        bud:929144,  act:(isSep||isOct) ? 828862 : (isAug||isJul||isJun||isMay) ? 741758  : 565627},
+    {name:'Construction',   bud:2339572, act:(isSep||isOct) ? 1778127 : (isAug||isJul||isJun||isMay) ? 1449450 : isApr ? 1117143 : 676837},
     {name:'Title Reg.',     bud:3041,    act:3084},
-    {name:'Kazoku Set-Up',  bud:3625,    act:(isSep||isAug||isJul||isJun||isMay||isApr||isMar) ? 4750 : 3075},
-    {name:'Legal Fees',     bud:46415,   act:34847},
-    {name:'Taxes',          bud:96215,   act:(isSep||isAug||isJul||isJun||isMay) ? 2779 : (isApr||isMar) ? 2185 : 283},
-    {name:'Other',          bud:9671,    act:3865},
+    {name:'Kazoku Set-Up',  bud:3625,    act:(isSep||isAug||isJul||isJun||isMay||isApr||isMar||isOct) ? 4750 : 3075},
+    {name:'Legal Fees',     bud:46415,   act:isJan ? 34847 : 35092},
+    {name:'Taxes',          bud:96215,   act:(isSep||isAug||isJul||isJun||isMay||isOct) ? 2779 : (isApr||isMar) ? 2185 : 283},
+    {name:'Other',          bud:9671,    act:isOct ? 10071 : 3865},
   ];
   const el = document.getElementById('kilGauges');
   if (!el) return;
@@ -3588,6 +3757,7 @@ function renderKILGauges() {
 
 // ─── KIL EXPENSE FORECAST TABLE ─────────────────────────────────
 function renderKILExpForecast() {
+  const isOct = activePeriod === '2026-10';
   const isSep = activePeriod === '2026-09';
   const isAug = activePeriod === '2026-08';
   const isJul = activePeriod === '2026-07';
@@ -3595,7 +3765,15 @@ function renderKILExpForecast() {
   const isMay = activePeriod === '2026-05';
   const isApr = activePeriod === '2026-04';
   const isMar = activePeriod === '2026-03';
-  const rows = isSep ? [
+  const rows = isOct ? [
+    // Oct 2026: Oct spent; Nov remaining per master Forecast Oct 2026
+    {cat:'PM Fees',       m:[0,0,0,0,0,0,0,0,0,0,0,0]},
+    {cat:'Construction',  m:[0,0,0,0,0,0,0,0,0,0,350936,0]},
+    {cat:'Title Reg.',    m:[0,0,0,0,0,0,0,0,0,0,0,0]},
+    {cat:'Legal Fees',    m:[0,0,0,0,0,0,0,0,0,0,1337,0]},
+    {cat:'Taxes',         m:[0,0,0,0,0,0,0,0,0,0,91979,0]},
+    {cat:'Other Fees',    m:[0,0,0,0,0,0,0,0,0,0,0,0]},
+  ] : isSep ? [
     // Sep 2026: Sep spent; Oct–Nov remaining per master Forecast Sep 2026
     {cat:'PM Fees',       m:[0,0,0,0,0,0,0,0,0,0,0,0]},
     {cat:'Construction',  m:[0,0,0,0,0,0,0,0,0,350936,0,0]},
@@ -4446,6 +4624,7 @@ function refreshAll() {
     '2026-07': {'5E':155867,'ATH':4727, 'LPE':176136,'ZPP':0},
     '2026-08': {'5E':69470,'ATH':4727,'LPE':89773,'ZPP':0},
     '2026-09': {'5E':69470,'ATH':4727,'LPE':89772,'ZPP':0},
+    '2026-10': {'5E':34243,'ATH':11222,'LPE':40984,'ZPP':0},
   };
   const _fcExpMap = _fcExpByPeriod[activePeriod] || _fcExpByPeriod['2026-06'];
   const _snap2  = periodSnapshots[activePeriod] || {};
@@ -5024,10 +5203,11 @@ function renderReturnBreakdown(ent) {
   const pSnap = periodSnapshots[activePeriod] || {};
   const pLabel = pSnap.label || 'Cur';          // e.g. "Jan 2026"
   const pMon   = pLabel.split(' ')[0];           // e.g. "Jan"
-  const prevMons = {'Jan':'Dec 2025','Feb':'Jan 2026','Mar':'Feb 2026','Apr':'Mar 2026','May':'Apr 2026','Jun':'May 2026','Jul':'Jun 2026','Aug':'Jul 2026','Sep':'Aug 2026'};
+  const prevMons = {'Jan':'Dec 2025','Feb':'Jan 2026','Mar':'Feb 2026','Apr':'Mar 2026','May':'Apr 2026','Jun':'May 2026','Jul':'Jun 2026','Aug':'Jul 2026','Sep':'Aug 2026','Oct':'Sep 2026'};
   const prevMon  = prevMons[pMon] || 'Prev';
 
   const isJan26  = activePeriod === '2026-01';
+  const isOct26  = activePeriod === '2026-10';
   const isSep26  = activePeriod === '2026-09';
   const isAug26  = activePeriod === '2026-08';
   const isJul26  = activePeriod === '2026-07';
@@ -5036,8 +5216,8 @@ function renderReturnBreakdown(ent) {
   const isApr26  = activePeriod === '2026-04';
   const isMar26  = activePeriod === '2026-03';
 
-  const ytdLabel    = isJan26 ? 'YTD Return (Jan)' : isSep26 ? 'YTD Return (Jan–Sep)' : isAug26 ? 'YTD Return (Jan–Aug)' : isJul26 ? 'YTD Return (Jan–Jul)' : isJun26 ? 'YTD Return (Jan–Jun)' : isMay26 ? 'YTD Return (Jan–May)' : isApr26 ? 'YTD Return (Jan–Apr)' : isMar26 ? 'YTD Return (Jan–Mar)' : 'YTD Return (Jan–Feb)';
-  const priorLabel  = isJan26 ? '—' : isSep26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug Return' : isAug26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul Return' : isJul26 ? 'Jan + Feb + Mar + Apr + May + Jun Return' : isJun26 ? 'Jan + Feb + Mar + Apr + May Return' : isMay26 ? 'Jan + Feb + Mar + Apr Return' : isApr26 ? 'Jan + Feb + Mar Return' : isMar26 ? 'Jan + Feb Return' : 'Jan Return';
+  const ytdLabel    = isJan26 ? 'YTD Return (Jan)' : isOct26 ? 'YTD Return (Jan–Oct)' : isSep26 ? 'YTD Return (Jan–Sep)' : isAug26 ? 'YTD Return (Jan–Aug)' : isJul26 ? 'YTD Return (Jan–Jul)' : isJun26 ? 'YTD Return (Jan–Jun)' : isMay26 ? 'YTD Return (Jan–May)' : isApr26 ? 'YTD Return (Jan–Apr)' : isMar26 ? 'YTD Return (Jan–Mar)' : 'YTD Return (Jan–Feb)';
+  const priorLabel  = isJan26 ? '—' : isOct26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug + Sep Return' : isSep26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug Return' : isAug26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul Return' : isJul26 ? 'Jan + Feb + Mar + Apr + May + Jun Return' : isJun26 ? 'Jan + Feb + Mar + Apr + May Return' : isMay26 ? 'Jan + Feb + Mar + Apr Return' : isApr26 ? 'Jan + Feb + Mar Return' : isMar26 ? 'Jan + Feb Return' : 'Jan Return';
   const mthRetLabel = pMon + ' Return';
   const mthDisLabel = pMon + ' Distribution';
   const mthDisShort = pMon + ' Dis';
@@ -5052,7 +5232,7 @@ function renderReturnBreakdown(ent) {
   set('bdgMtdLabel',  mthRetLabel);
   setHtml('bdgMtdFormula', '(' + pMon + ' NAV − ' + prevMon + ' NAV)<br>+ ' + pMon + ' Distribution');
   set('bdgYtdLabel',  ytdLabel);
-  setHtml('bdgYtdFormula', isJan26 ? 'Jan Return only' : isSep26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug + Sep Return' : isAug26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug Return' : isJul26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul Return' : isJun26 ? 'Jan + Feb + Mar + Apr + May + Jun Return' : isMay26 ? 'Jan + Feb + Mar + Apr + May Return' : isApr26 ? 'Jan + Feb + Mar + Apr Return' : isMar26 ? 'Jan + Feb + Mar Return' : 'Jan + Feb Return');
+  setHtml('bdgYtdFormula', isJan26 ? 'Jan Return only' : isOct26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug + Sep + Oct Return' : isSep26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug + Sep Return' : isAug26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul + Aug Return' : isJul26 ? 'Jan + Feb + Mar + Apr + May + Jun + Jul Return' : isJun26 ? 'Jan + Feb + Mar + Apr + May + Jun Return' : isMay26 ? 'Jan + Feb + Mar + Apr + May Return' : isApr26 ? 'Jan + Feb + Mar + Apr Return' : isMar26 ? 'Jan + Feb + Mar Return' : 'Jan + Feb Return');
   setHtml('bdgAtFormula',  '(' + pMon + ' NAV − Principal)<br>+ Cumulative Distributions');
 
   set('bdgH1', prevMon + ' NAV');
@@ -5063,7 +5243,7 @@ function renderReturnBreakdown(ent) {
   set('bdgFH1', prevMon + ' NAV');
   set('bdgFH2', curNavLabel);
   set('bdgFH3', mthDisShort);
-  set('bdgFH4', isJan26 ? '—' : (isSep26 ? 'Jan–Aug' : isAug26 ? 'Jan–Jul' : isJul26 ? 'Jan–Jun' : isJun26 ? 'Jan–May' : isMay26 ? 'Jan–Apr' : isApr26 ? 'Jan–Mar' : isMar26 ? 'Jan+Feb' : 'Jan Ret'));
+  set('bdgFH4', isJan26 ? '—' : (isOct26 ? 'Jan–Sep' : isSep26 ? 'Jan–Aug' : isAug26 ? 'Jan–Jul' : isJul26 ? 'Jan–Jun' : isJun26 ? 'Jan–May' : isMay26 ? 'Jan–Apr' : isApr26 ? 'Jan–Mar' : isMar26 ? 'Jan+Feb' : 'Jan Ret'));
   set('bdgFH5', mthRetShort);
 
   const notesEl = document.getElementById('bdgNotes');
@@ -5697,6 +5877,19 @@ const _capCallByPeriod = {
     {fund:'CA Select Co-Inv.',    ent:'LPE', m:[0,0,0,0,0,0,0,0,0,70000,0,0]},
     // ZPP — all zero per master
   ],
+  '2026-10': [
+    // 5E — Nov: LEX 175k, Colbeck 771.2k, PSG 250k; Dec: MSA 5k, Colbeck 500k
+    {fund:'MSA Venture III',      ent:'5E',  m:[0,0,0,0,0,0,0,0,0,0,0,5000]},
+    {fund:'Lexington Cap. X',     ent:'5E',  m:[0,0,0,0,0,0,0,0,0,0,175000,0]},
+    {fund:'Colbeck Strat. III',   ent:'5E',  m:[0,0,0,0,0,0,0,0,0,0,771203,500000]},
+    {fund:'PSG Equity VI',        ent:'5E',  m:[0,0,0,0,0,0,0,0,0,0,250000,0]},
+    // ATH — none per master Forecast Oct 2026
+    // LPE — Nov: Clearlake 350k, Galvanize 125k, Thoma 500k
+    {fund:'Clearlake Cap. VIII',  ent:'LPE', m:[0,0,0,0,0,0,0,0,0,0,350000,0]},
+    {fund:'Galvanize Innov. I',   ent:'LPE', m:[0,0,0,0,0,0,0,0,0,0,125000,0]},
+    {fund:'Thoma Bravo XVI-A',    ent:'LPE', m:[0,0,0,0,0,0,0,0,0,0,500000,0]},
+    // ZPP — all zero per master
+  ],
 };
 function getCapCallData() {
   return _capCallByPeriod[activePeriod] || _capCallByPeriod['2026-07'];
@@ -5833,6 +6026,18 @@ const _expForecastByPeriod = {
     {ent:'LPE', type:'Management Fee',   m:[0,0,0,0,0,0,0,0,0,34091,0,34091]},
     {ent:'LPE', type:'Legal Fee',        m:[0,0,0,0,0,0,0,0,14394,5758,0,0]},
     {ent:'LPE', type:'Professional Fee', m:[0,0,0,0,0,0,0,0,303,0,0,1136]},
+    // ZPP — no expense forecast
+  ],
+  '2026-10': [
+    // 5E — Nov: Professional Fee 152; Dec: Management Fee 34091 (from 06. Expenses Forecast)
+    {ent:'5E',  type:'Management Fee',   m:[0,0,0,0,0,0,0,0,0,0,0,34091]},
+    {ent:'5E',  type:'Professional Fee', m:[0,0,0,0,0,0,0,0,0,0,152,0]},
+    // ATH — Nov: Professional Fee 11222
+    {ent:'ATH', type:'Professional Fee', m:[0,0,0,0,0,0,0,0,0,0,11222,0]},
+    // LPE — Nov: Legal Fee 5758; Dec: Management Fee 34091, Professional Fee 1136
+    {ent:'LPE', type:'Management Fee',   m:[0,0,0,0,0,0,0,0,0,0,0,34091]},
+    {ent:'LPE', type:'Legal Fee',        m:[0,0,0,0,0,0,0,0,0,0,5758,0]},
+    {ent:'LPE', type:'Professional Fee', m:[0,0,0,0,0,0,0,0,0,0,0,1136]},
     // ZPP — no expense forecast
   ],
 };
